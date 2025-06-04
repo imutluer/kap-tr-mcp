@@ -5,7 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "kap-sdk>=0.1.18",
+    "kap-sdk",
     "mcp[cli]>=1.9.0",
     "requests>=2.32.3",
 ]
